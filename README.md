@@ -1,5 +1,7 @@
 # VELMORA — فروشگاه مد و سبک زندگی
 
+[![Deploy VELMORA to GitHub Pages](https://github.com/bahadran-fullstack/velmora-website/actions/workflows/deploy.yml/badge.svg)](https://github.com/bahadran-fullstack/velmora-website/actions/workflows/deploy.yml)
+
 وب‌سایت نمایشی فرانت‌اند برای برند فرضی **VELMORA (وِلمورا)** — یک فروشگاه اینترنتی کامل، واکنش‌گرا و کاملاً استاتیک.
 
 > این پروژه یک **نسخه نمایشی (Demo)** است: هیچ بک‌اند، دیتابیس یا درگاه پرداخت واقعی ندارد. سبد خرید و علاقه‌مندی‌ها فقط در مرورگر (localStorage) نگه‌داری می‌شوند.
@@ -44,14 +46,13 @@ npx serve .
 
 ## انتشار در GitHub Pages
 
-پروژه کاملاً استاتیک است و به GitHub Actions نیازی ندارد:
+انتشار به‌صورت خودکار با GitHub Actions انجام می‌شود (`.github/workflows/deploy.yml`):
 
-1. مخزن را بسازید و این فایل‌ها را push کنید.
-2. در تنظیمات مخزن: **Settings → Pages → Build and deployment → Deploy from a branch**
-3. برنچ `main` و پوشه `/ (root)` را انتخاب کنید.
-4. آدرس سایت: `https://<username>.github.io/<repo-name>/`
+- هر push به شاخه `main` سایت را دوباره منتشر می‌کند؛ وضعیت انتشار در تب **Actions → Deploy VELMORA to GitHub Pages** دیده می‌شود.
+- آدرس سایت: **https://bahadran-fullstack.github.io/velmora-website/**
+- انتشار دستی: از تب Actions، اجرای دستی Workflow با گزینه **Run workflow**.
 
-> فایل `.nojekyll` در ریشه پروژه قرار دارد تا GitHub Pages بدون پردازش Jekyll، همه فایل‌ها را همان‌طور که هستند سرو کند.
+> فایل `.nojekyll` در ریشه پروژه قرار دارد تا GitHub Pages بدون پردازش Jekyll، همه فایل‌ها را همان‌طور که هستند سرو کند. همه مسیرهای سایت نسبی‌اند و زیر پوشه پروژه (`/velmora-website/`) بدون هیچ تغییری کار می‌کنند.
 
 ## سفارشی‌سازی داده‌ها
 
