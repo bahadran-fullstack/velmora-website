@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>خانه | ولمورا — فروشگاه مد و سبک زندگی</title>
+  <meta name="description" content="فروشگاه آنلاین ولمورا؛ پیراهن، کیف، زیورآلات و عطر با طراحی اورجینال">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/Vazirmatn-Regular.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/Vazirmatn-Bold.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/CormorantGaramond-600.woff2">
+  <link rel="preload" as="image" href="images/hero-1.webp">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="page">
+<a class="skip-link" href="#main">پرش به محتوا</a>
+
+<div class="announce">ارسال رایگان برای سفارش‌های بالای ۱٬۵۰۰٬۰۰۰ تومان</div>
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <button class="icon-btn nav-toggle" id="navToggle" aria-label="باز کردن منو" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+    <a class="logo" href="index.html" aria-label="ولمورا — صفحه اصلی"><svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true" fill="none"><path d="M6 5 16 27 26 5" stroke="#211D18" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 2.8 16 1.2 30 2.8" stroke="#9C4A2F" stroke-width="1.4" stroke-linecap="round"/></svg><span class="logo-word">VELMORA</span></a>
+    <nav class="main-nav" aria-label="ناوبری اصلی">
+      <ul>
+        <li><a href="index.html" aria-current="page">خانه</a></li>
+        <li><a href="shop.html">فروشگاه</a></li>
+        <li class="has-drop">
+          <a href="shop.html">دسته‌بندی‌ها</a>
+          <ul class="drop"><li><a href="shop.html?cat=dress">پیراهن و بلوز</a></li><li><a href="shop.html?cat=bag">کیف</a></li><li><a href="shop.html?cat=jewelry">زیورآلات</a></li><li><a href="shop.html?cat=perfume">عطر</a></li></ul>
+        </li>
+        <li><a href="about.html">درباره ما</a></li>
+        <li><a href="contact.html">تماس</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="جستجو"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button>
+      <a class="icon-btn" href="wishlist.html" aria-label="علاقه‌مندی‌ها"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.7 4.3 13a4.8 4.8 0 0 1 0-6.8 4.8 4.8 0 0 1 6.8 0l.9.9.9-.9a4.8 4.8 0 0 1 6.8 0 4.8 4.8 0 0 1 0 6.8Z"/></svg><span class="badge-count" id="wishCount" hidden>۰</span></a>
+      <a class="icon-btn" href="cart.html" aria-label="سبد خرید"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l1 13H5Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="badge-count" id="cartCount" hidden>۰</span></a>
+    </div>
+  </div>
+</header>
+<div class="drawer" id="drawer" hidden>
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <aside class="drawer-panel" role="dialog" aria-modal="true" aria-label="منوی موبایل">
+      <div class="drawer-head"><span class="logo-word latin">VELMORA</span><button class="icon-btn" data-close-drawer aria-label="بستن منو"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+      <nav class="drawer-nav" aria-label="ناوبری موبایل">
+        <ul>
+          <li><a href="index.html">خانه</a></li>
+          <li><a href="shop.html">فروشگاه</a></li>
+          <li><a href="about.html">درباره ما</a></li>
+          <li><a href="contact.html">تماس</a></li>
+          <li class="drop-title">دسته‌بندی‌ها</li>
+          <ul><li><a href="shop.html?cat=dress">پیراهن و بلوز</a></li><li><a href="shop.html?cat=bag">کیف</a></li><li><a href="shop.html?cat=jewelry">زیورآلات</a></li><li><a href="shop.html?cat=perfume">عطر</a></li></ul>
+        </ul>
+      </nav>
+    </aside>
+  </div>
+  <div class="search-modal" id="searchModal" hidden>
+    <div class="search-backdrop" data-close-search></div>
+    <div class="search-panel" role="dialog" aria-modal="true" aria-label="جستجوی محصولات">
+      <div class="search-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg><input id="searchInput" type="search" placeholder="جستجوی محصول… (مثلاً: کیف، عطر، پیراهن)" aria-label="عبارت جستجو"></div>
+      <div class="search-results" id="searchResults"><p class="sr-hint">نام محصول یا دسته‌بندی را بنویسید؛ نتیجه‌ها همین‌جا نمایش داده می‌شوند.</p></div>
+    </div>
+  </div>
+<main id="main">
+
+<section class="hero" id="hero">
+  <div class="hero-track" id="heroTrack"><h1 class="sr-only">فروشگاه ولمورا — مد و سبک زندگی</h1>
+    <div class="hero-slide">
+      <img src="images/hero-1.webp" alt="کالکشن آذر ۱۴۰۵ ولمورا — پیراهن و بلوز پارچه‌ای" width="1344" height="756" fetchpriority="high">
+      <div class="hero-content"><div class="hero-panel">
+        <span class="hero-kicker">کالکشن آذر ۱۴۰۵</span>
+        <h2 class="hero-title">لطافتی که هر روز با شماست</h2>
+        <p class="hero-sub">پیراهن‌ها و بلوزهای پارچه‌ای ولمورا؛ طراحی در تهران و تولید با پارچه‌های طبیعی.</p>
+        <a class="btn" href="shop.html">مشاهده تازه‌ها</a>
+      </div></div>
+    </div>
+    <div class="hero-slide">
+      <img src="images/hero-2.webp" alt="کیف‌های چرم دست‌دوز ولمورا" width="1344" height="756" loading="lazy">
+      <div class="hero-content"><div class="hero-panel">
+        <span class="hero-kicker">کیف‌های چرمی</span>
+        <h2 class="hero-title">ساخته‌شده برای سال‌ها</h2>
+        <p class="hero-sub">چرم طبیعی، دوخت تقویت‌شده و یراق برنجی؛ همراه روزمره شما.</p>
+        <a class="btn" href="shop.html?cat=bag">خرید کیف</a>
+      </div></div>
+    </div>
+    <div class="hero-slide">
+      <img src="images/hero-3.webp" alt="عطرهای امضای ولمورا" width="1344" height="756" loading="lazy">
+      <div class="hero-content"><div class="hero-panel">
+        <span class="hero-kicker">عطرهای امضا</span>
+        <h2 class="hero-title">رایحه‌ای که یادتان می‌مانند</h2>
+        <p class="hero-sub">دو رایحه امضای ولمورا؛ گرم، ماندگار و بدون شلوغی.</p>
+        <a class="btn" href="shop.html?cat=perfume">کشف عطرها</a>
+      </div></div>
+    </div>
+  </div>
+  <button class="hero-arrow hero-prev" id="heroPrev" aria-label="اسلاید قبلی"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m10 6 6 6-6 6"/></svg></button>
+  <button class="hero-arrow hero-next" id="heroNext" aria-label="اسلاید بعدی"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 6-6 6 6 6"/></svg></button>
+  <div class="hero-dots" id="heroDots"></div>
+</section>
+
+<section class="features"><div class="container features-grid">
+      <div class="feature">
+        <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h11v9H2zM13 10h4l3 3v3h-7z"/><circle cx="6.5" cy="17.5" r="1.6"/><circle cx="16.5" cy="17.5" r="1.6"/></svg></span>
+        <span><b>ارسال سریع</b><span>به سراسر کشور</span></span>
+      </div>
+      <div class="feature">
+        <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.5 3 8.2 7 10 4-1.8 7-5.5 7-10V6Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+        <span><b>ضمانت اصالت</b><span>کالای اورجینال</span></span>
+      </div>
+      <div class="feature">
+        <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></span>
+        <span><b>۷ روز بازگشت</b><span>بدون قید و شرط</span></span>
+      </div>
+      <div class="feature">
+        <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10.5h18M7 15h4"/></svg></span>
+        <span><b>پرداخت امن</b><span>درگاه معتبر</span></span>
+      </div>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="section-head"><div><span class="section-kicker">دسته‌بندی‌ها</span><h2 class="section-title">از کجا شروع کنید؟</h2></div></div>
+  <div class="cat-grid">
+      <a class="cat-card reveal" href="shop.html?cat=dress">
+        <img src="images/dress-01.webp" alt="پیراهن و بلوز" loading="lazy" width="819" height="1024">
+        <div class="cat-overlay"></div>
+        <span class="cat-label"><b>پیراهن و بلوز</b><span>۴ محصول</span></span>
+      </a>
+      <a class="cat-card reveal" href="shop.html?cat=bag">
+        <img src="images/bag-01.webp" alt="کیف" loading="lazy" width="819" height="1024">
+        <div class="cat-overlay"></div>
+        <span class="cat-label"><b>کیف</b><span>۳ محصول</span></span>
+      </a>
+      <a class="cat-card reveal" href="shop.html?cat=jewelry">
+        <img src="images/jewel-01.webp" alt="زیورآلات" loading="lazy" width="819" height="1024">
+        <div class="cat-overlay"></div>
+        <span class="cat-label"><b>زیورآلات</b><span>۳ محصول</span></span>
+      </a>
+      <a class="cat-card reveal" href="shop.html?cat=perfume">
+        <img src="images/parf-01.webp" alt="عطر" loading="lazy" width="819" height="1024">
+        <div class="cat-overlay"></div>
+        <span class="cat-label"><b>عطر</b><span>۲ محصول</span></span>
+      </a>
+  </div>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="section-head">
+    <div><span class="section-kicker">تازه رسیده‌ها</span><h2 class="section-title">تازه‌ها</h2></div>
+    <div class="row-nav">
+      <a class="link-more" href="shop.html">مشاهده همه <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m6-6-6 6 6 6"/></svg></a>
+      <button class="row-btn" data-row-prev="newRow" aria-label="قبلی"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m10 6 6 6-6 6"/></svg></button>
+      <button class="row-btn" data-row-next="newRow" aria-label="بعدی"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 6-6 6 6 6"/></svg></button>
+    </div>
+  </div>
+  <div class="row-scroll" id="newRow" data-grid="new"></div>
+</div></section>
+
+<section class="section"><div class="container editorial">
+  <div class="editorial-media"><img src="images/atelier.webp" alt="کارگاه ولمورا" loading="lazy" width="1344" height="768"></div>
+  <div class="editorial-body">
+    <span class="section-kicker">داستان ما</span>
+    <h2 class="section-title">در کارگاه ولمورا چه می‌گذرد؟</h2>
+    <p>هر قطعه از یک الگوی دستی شروع می‌شود؛ پارچه را خودمان انتخاب می‌کنیم، در تهران تولید می‌کنیم و کم تولید می‌کنیم تا هر دوخت، ملاحظه‌شده باشد.</p>
+    <a class="btn btn-outline" href="about.html">بیشتر بخوانید</a>
+  </div>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="section-head">
+    <div><span class="section-kicker">انتخاب مشتری‌ها</span><h2 class="section-title">پرفروش‌ها</h2></div>
+    <div class="row-nav">
+      <a class="link-more" href="shop.html">مشاهده همه <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m6-6-6 6 6 6"/></svg></a>
+      <button class="row-btn" data-row-prev="bestRow" aria-label="قبلی"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m10 6 6 6-6 6"/></svg></button>
+      <button class="row-btn" data-row-next="bestRow" aria-label="بعدی"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 6-6 6 6 6"/></svg></button>
+    </div>
+  </div>
+  <div class="row-scroll" id="bestRow" data-grid="best"></div>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="section-head"><div><span class="section-kicker">اعتماد شما</span><h2 class="section-title">از زبان مشتری‌ها</h2></div></div>
+  <div class="testi-grid">
+      <figure class="testi-card reveal">
+        <p class="stars" aria-hidden="true">★★★★★</p>
+        <blockquote>«کیف کارامِل را دو ماه است هر روز می‌برم؛ دوخت و یراقش هنوز مثل روز اول است.»</blockquote>
+        <figcaption class="testi-meta"><b>نگار</b> — از تهران</figcaption>
+      </figure>
+      <figure class="testi-card reveal">
+        <p class="stars" aria-hidden="true">★★★★★</p>
+        <blockquote>«عطر کهربا دقیقاً همان چیزی بود که دنبالش بودم؛ گرم، ماندگار و بی‌ادعا.»</blockquote>
+        <figcaption class="testi-meta"><b>آریا</b> — از شیراز</figcaption>
+      </figure>
+      <figure class="testi-card reveal">
+        <p class="stars" aria-hidden="true">★★★★★</p>
+        <blockquote>«پیراهن ساری را برای یک مهمانی گرفتم؛ پارچه‌اش در واقعیت هم همین‌قدر خوب است.»</blockquote>
+        <figcaption class="testi-meta"><b>سارا</b> — از اصفهان</figcaption>
+      </figure>
+  </div>
+</div></section>
+
+<section class="section"><div class="container newsletter">
+  <div>
+    <h2>اول از همه باخبر شوید</h2>
+    <p>کالکشن‌های جدید و تخفیف‌های فصلی را در ایمیل‌تان دریافت کنید؛ بدون مزاحمت.</p>
+  </div>
+  <form id="newsForm">
+    <input type="email" required placeholder="ایمیل شما" aria-label="ایمیل شما">
+    <button class="btn btn-accent" type="submit">عضویت</button>
+  </form>
+</div></section>
+
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="f-col f-brand">
+      <a class="logo" href="index.html" aria-label="ولمورا"><svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true" fill="none"><path d="M6 5 16 27 26 5" stroke="#211D18" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 2.8 16 1.2 30 2.8" stroke="#9C4A2F" stroke-width="1.4" stroke-linecap="round"/></svg><span class="logo-word latin">VELMORA</span></a>
+      <p class="f-about">ولمورا فروشگاه مد و سبک زندگی است؛ قطعه‌های کم‌شمار اما دقیق، با پارچه‌های طبیعی و چرم دست‌دوز. طراحی در تهران، سفارش‌سازی در کارگاه خودمان.</p>
+      <div class="f-social"><a href="#" aria-label="اینستاگرام ولمورا"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a><a href="#" aria-label="تلگرام ولمورا"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m21 4-3.2 15.2c-.15.7-.6.87-1.22.54l-3.37-2.48-1.63 1.57c-.18.18-.33.33-.68.33l.24-3.43L17.3 9.9c.27-.24-.06-.38-.42-.14l-7.4 4.66-3.18-1c-.7-.22-.71-.7.15-1.03L20 3.5c.57-.22 1.07.13.99 1.05Z"/></svg></a><a href="#" aria-label="واتساپ ولمورا"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5Z"/><path d="M9 9.2c0 3 2.8 5.8 5.8 5.8.9 0 1.7-.9 1.7-1.5l-2-1.3-.9.9c-1-.4-2.3-1.7-2.7-2.7l.9-.9L10.5 7.5C9.9 7.5 9 8.3 9 9.2Z"/></svg></a></div>
+    </div>
+    <div class="f-col">
+      <h4>دسترسی سریع</h4>
+      <ul>
+        <li><a href="index.html">خانه</a></li>
+        <li><a href="shop.html">فروشگاه</a></li>
+        <li><a href="about.html">درباره ما</a></li>
+        <li><a href="contact.html">تماس</a></li>
+        <li><a href="cart.html">سبد خرید</a></li>
+        <li><a href="wishlist.html">علاقه‌مندی‌ها</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h4>دسته‌بندی‌ها</h4>
+      <ul>
+        <li><a href="shop.html?cat=dress">پیراهن و بلوز</a></li>
+        <li><a href="shop.html?cat=bag">کیف</a></li>
+        <li><a href="shop.html?cat=jewelry">زیورآلات</a></li>
+        <li><a href="shop.html?cat=perfume">عطر</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h4>تماس با ما</h4>
+      <ul>
+        <li>تهران، خیابان ولیعصر، پلاک ۰۰۰ (نمونه دمو)</li>
+        <li>hello@velmora.example</li>
+        <li>۰۲۱–۹۱۰۰۰۰۰۰ (نمونه)</li>
+        <li>شنبه تا پنجشنبه، ۹ تا ۱۸</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© ۱۴۰۵ ولمورا — نسخه نمایشی فرانت‌اند؛ بدون درگاه پرداخت واقعی.</p>
+    <p class="latin">VELMORA · Original Demo Storefront</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

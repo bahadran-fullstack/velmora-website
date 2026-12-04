@@ -1,0 +1,8 @@
+وزیرمتن (Vazirmatn) — Copyright 2015 Saber Rastikerdar
+مجوز: SIL Open Font License 1.1 — https://github.com/rastikerdar/vazirmatn
+
+Cormorant Garamond — Copyright 2015 Christian Thalmann (Catharsis Fonts)
+مجوز: SIL Open Font License 1.1 — https://github.com/CatharsisFonts/Cormorant
+
+متن کامل مجوز SIL Open Font License 1.1 در آدرس زیر در دسترس است:
+https://openfontlicense.org/
